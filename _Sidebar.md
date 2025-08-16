@@ -1,4 +1,4 @@
-- [Git Convention](Git-Convention)
+# [Git Convention](Git-Convention)
   - [Branch Naming](Branch-Naming)
   - [Commit Convention](Commit-Convention)
   - [코드 작성 규칙](코드-작성-규칙)
