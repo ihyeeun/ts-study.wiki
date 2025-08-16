@@ -1,7 +1,12 @@
-## [Git Convention](Git-Convention)
+<details>
+<summary>Git Convention</summary>
+
 ### [1. Branch Naming](Branch-Naming)
 ### [2. Commit Convention](Commit-Convention)
 ### [3. 코드 작성 규칙](코드-작성-규칙)
 ### [4. PR/ISSUE Template](PR-ISSUE-Template)
+<hr/>
+</details>
+
 
 ## [1강-TS 개론](1강-TS-개론)
