@@ -1,3 +1,4 @@
-Welcome to the ts-study wiki!
+_Welcome to the ts-study wiki!_
 
-어떤 기준으로 **코드를 작성**했는지 기록하기 위함.
+> 이 문서는 본 프로젝트의 Git 사용 규칙을 정리한 것입니다.  
+> 브랜치 네이밍, 커밋 메시지 규칙, PR/Issue 템플릿, 코드 작성 규칙을 포함합니다.
