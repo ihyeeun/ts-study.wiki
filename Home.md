@@ -12,3 +12,4 @@ _Welcome to the ts-study wiki!_
 ### [👉 제네릭 (Click!)](7강-제네릭)
 ### [👉 타입 조작하기 (Click!)](8강-타입-조작하기)
 ### [👉 조건부 타입 (Click!)](9강-조건부-타입)
+### [👉 Utility Type (Click!)](10강-Utility-Type)
