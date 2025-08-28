@@ -53,7 +53,7 @@ setupTests.js
 > [!warning]
 > 지금 현재 import 문에서 에러가 발생하고 있는데 
 > `모듈 '"/Users/ihyeeun/Desktop/ihyeeun/Study/onebite-typescript/section11/node_modules/@types/react-dom/client"'에는 기본 내보내기가 없습니다.ts(1192)` 라고 나온다.
-> 이는 lib를 들어가보면 `export defalut`가 아닌 `export`만 하고 있는데
+> 이는 lib를 들어가보면 `export default`가 아닌 `export`만 하고 있는데
 > 기본 import를 하고 있기에 발생하는 에러이다.
 
 이를 해결하기 위해서 `tsconfig.json`에 `"esModuleInterop": true`를 추가하면 된다.
@@ -144,7 +144,7 @@ lodash :
 만약 TS마크가 안 붙어 있고, DT 마크가 붙어있다면 그 마크를 클릭해서 TS 가 있는지 확인해야한다.
 
 ## 6강) TS 템플릿 소개
-`npx react-create-app . --templeate typescript`
+`npx create-react-app . --template typescript`
 
 이렇게 명령어를 입력하면 처음부터 TS 프로젝트로 시작할 것이라면 위 명령어를 입력하면 된다.
 
